@@ -1,5 +1,5 @@
 (async () => {
-    const DEFAULT_SB3_URL = "https://cattymod.app/assets/default.sb3";
+    const DEFAULT_SB3_URL = "https://https://elephantmod059/ElephantMod.github.io/assets/default.sb3";
 
     // Wait for VM helper
     const waitForVM = () => new Promise(resolve => {
